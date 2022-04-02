@@ -1,0 +1,1 @@
+Welcome to the AirPvP wiki! AirPvP, an [https://www.airbnb.com/](AirBnB) clone, is an online marketplace for lodging (primarily for homestays, vacation rentals, and tourism activities). In the gaming world, PvP stands for Player vs Player. The concept of this clone is for players to rent locations from various video game worlds and duke it out! 
