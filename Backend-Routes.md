@@ -14,14 +14,12 @@ POST /logout
 ```
 
 ## Spots
-All users can view all spots
+All users can view all spots and individual spots
 ```
 GET /spots
-```
-and individual spots
-```
-GET /spots/:spotId
 
+GET /spots/:spotId
+```
 Logged in users can create, edit, and delete their own spots
 ```
 POST /spots
